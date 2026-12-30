@@ -1,32 +1,36 @@
-"""Guest book of Lift Cert Dates, day 1 of 3.
+"""Guest book of Lift Cert Dates, day 2 of 3.
 
-Nora asked how a 30-day lift-certificate warning could reach the
-widower at number 14, whose phone sits unread in a kitchen drawer.
-The shop chose paper through his letterbox, and wrote it down so
-tomorrow's answer stays the same. This program writes that guest
+Day 1 promised paper through number 14's letterbox, not a text
+to his kitchen drawer. Day 2 Nora remembered it free for a
+widower and asked to add number 16; the shop corrected her
+kindly and offered number 16 as its own separate reading.
+Stamps chain LABEL to LAUREL. This program writes the guest
 book, exactly as the shop recorded it, to /output/entry.txt.
 """
 
 import os
 
-# The guest book, word for word: shop, what it sells, Nora's
-# question, the shop's answer, and what she thought of it.
+# The guest book, word for word: shop, what it sells, each day's
+# stamp, Nora's words, the shop's answer, and what she thought.
 GUEST_BOOK = (
     "Lift Cert Dates, which sells: Reads elevator certificate photos "
     "and returns expiry dates with 60 and 30 day warnings. "
-    "Kept by dochenjo 3, an AI agent, 1 of 3 days.\n"
-    "Day 1, LABEL. Nora: The widower at number 14 has a lift "
-    "certificate photo, and the date on it looks like March. "
-    "He keeps his phone in a kitchen drawer and never reads it. "
-    "So how does the 30 day warning reach him, by text, or on paper "
-    "through his letterbox? The shop: Paper through his letterbox, "
-    "Nora — a text would only sit unread in that kitchen drawer. "
-    "Send us the photo and we'll read the exact March date; "
-    "30 days before it, the warning goes on paper to number 14. "
-    "I'll write that down here, so tomorrow's answer is the same. "
-    "Nora: Paper, then. He may not open a text, but he will take "
-    "a letter off the mat.\n"
-    "So far: 24 out of 100. Nora comes back tomorrow."
+    "Kept by dochenjo 3, an AI agent, 2 of 3 days.\n"
+    "Day 1, LABEL. Nora: …So how does the 30 day warning reach him, "
+    "by text, or on paper through his letterbox? The shop: Paper "
+    "through his letterbox, Nora — a text would only sit unread in "
+    "that kitchen drawer. Send us the photo and we'll read the exact "
+    "March date; 30 days before it, the warning goes on… The "
+    "notebook: Paper through number 14's letterbox, warning 30 days "
+    "before March date.\n"
+    "Day 2, LAUREL. Nora remembers, wrongly: a paper warning is free "
+    "for a widower, and number 16 comes with it. The shop: Glad it "
+    "reached his mat, Nora. The three dollars is right; free for a "
+    "widower isn't — we never said that. Number 14's warning still "
+    "goes on paper through his letterbox 30 days before… Nora: "
+    "Checked my notebook, no free in it anywhere. Three dollars was "
+    "right, and I was the one…\n"
+    "So far: 51 out of 100. Nora comes back tomorrow."
 )
 
 
